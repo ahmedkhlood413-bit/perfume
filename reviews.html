@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Reviews — Perfumes</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <style>
+    body {
+      font-family: system-ui, sans-serif;
+      background: #fff;
+    }
+
+    /* HERO */
+    .hero-reviews {
+      min-height: 50vh;
+      background-image: linear-gradient(rgba(0,0,0,0.55), rgba(0,0,0,0.55)), url('reviews-bg.jpg');
+      background-size: cover;
+      background-position: center;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      color: #fff;
+      padding: 4rem 1rem;
+    }
+
+    .avatar {
+      width: 100px;
+      height: 100px;
+      object-fit: cover;
+      border-radius: 50%;
+      margin-bottom: 1rem;
+      border: 3px solid #fff;
+    }
+
+    /* Modern Section */
+    .phone-img {
+      width: 280px;
+      border-radius: 28px;
+      z-index: 1;
+    }
+
+    .review-wrapper {
+      max-width: 700px;
+      margin: auto;
+      position: relative;
+    }
+
+    .review-bubble {
+      position: absolute;
+      background: #fff;
+      padding: 10px 15px;
+      border-radius: 18px;
+      box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+      width: 160px;
+      z-index: 2;
+      text-align: center;
+    }
+
+    .avatar-sm {
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      object-fit: cover;
+      margin-bottom: 6px;
+      border: 2px solid #f0e4d7;
+    }
+  </style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark shadow-sm">
+  <div class="container">
+    <a class="navbar-brand d-flex align-items-center gap-2" href="index.html">
+      <img src="logo.avif" width="40" height="40" class="rounded" alt="logo">
+      <strong>Perfumes</strong>
+    </a>
+
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="nav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="shop.html">Shop</a></li>
+        <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+        <li class="nav-item"><a class="nav-link active" href="reviews.html">Reviews</a></li>
+        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+        <li class="nav-item"><a class="nav-link" href="login.html">Login</a></li>
+        <li class="nav-item"><a class="nav-link" href="register.html">Register</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero-reviews">
+  <div class="container">
+    <h1>Customer Reviews</h1>
+    <p class="lead mt-2">Real experiences from our satisfied customers</p>
+  </div>
+</section>
+
+<!-- Basic Reviews -->
+<section class="bg-dark text-white py-5">
+  <div class="container">
+    <h2 class="text-center mb-4">Customer Reviews</h2>
+    <div class="row text-center g-4">
+
+      <div class="col-md-4">
+        <img src="lila.jpg" alt="Avatar" class="avatar"
+             onerror="this.src='https://source.unsplash.com/200x200/?woman,face'">
+        <p>⭐⭐⭐⭐⭐ <br>"Amazing quality perfumes! Highly recommended."</p>
+      </div>
+
+      <div class="col-md-4">
+        <img src="sara.jpg" alt="Avatar" class="avatar"
+             onerror="this.src='https://source.unsplash.com/200x200/?girl,face'">
+        <p>⭐⭐⭐⭐⭐ <br>"Loved the scent and the packaging was luxurious."</p>
+      </div>
+
+      <div class="col-md-4">
+        <img src="jjj.jpg" alt="Avatar" class="avatar"
+             onerror="this.src='https://source.unsplash.com/200x200/?man,face'">
+        <p>⭐⭐⭐⭐⭐ <br>"Great value and fast delivery! Will buy again."</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- Modern Floating Reviews -->
+<section class="py-5 bg-light">
+  <div class="container text-center">
+    <h2 class="mb-5 fw-bold">Customer Reviews</h2>
+
+    <div class="review-wrapper">
+
+      <img src="reviews.png" class="phone-img" alt="Phone Mockup">
+
+      <!-- Bubbles -->
+
+      <div class="review-bubble" style="top: 10%; left: 12%;">
+        <img src="lila.jpg" class="avatar-sm">
+        <h6 class="fw-bold mb-1">Amanda</h6>
+        <p class="small mb-0">Amazing perfumes and fast delivery!</p>
+      </div>
+
+      <div class="review-bubble" style="top: 10%; right: 12%;">
+        <img src="sara.jpg" class="avatar-sm">
+        <h6 class="fw-bold mb-1">Ariana</h6>
+        <p class="small mb-0">Loved the scent and luxurious packaging!</p>
+      </div>
+
+      <div class="review-bubble" style="bottom: 10%; left: 12%;">
+        <img src="jjj.jpg" class="avatar-sm">
+        <h6 class="fw-bold mb-1">Melissa</h6>
+        <p class="small mb-0">Long-lasting elegant fragrance!</p>
+      </div>
+
+      <div class="review-bubble" style="bottom: 10%; right: 12%;">
+        <img src="eliza.jpg" class="avatar-sm">
+        <h6 class="fw-bold mb-1">Elizabeth</h6>
+        <p class="small mb-0">Absolutely amazing — will buy again!</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="bg-dark text-white text-center py-4 mt-5">
+  <small>&copy; <span id="year"></span> Perfumes — All Rights Reserved.</small>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script>
+  document.getElementById("year").textContent = new Date().getFullYear();
+</script>
+
+</body>
+</html>
